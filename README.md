@@ -115,9 +115,10 @@ Open [http://localhost:5173](http://localhost:5173) and dive into the world of �
 <br/>
 
 1. Fork this repo to your GitHub account
-2. Import it at [vercel.com/new](https://vercel.com/new)
-3. Add your Supabase env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`)
-4. Hit **Deploy** — your own Bengali news platform is live! 🎉
+2. Create a Firebase project & enable the services you use (Auth / Firestore)
+3. Import the repo at [vercel.com/new](https://vercel.com/new)
+4. Add your Firebase env vars (`VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`)
+5. Hit **Deploy** — your own Bengali news platform is live! 🎉
 
 </details>
 
@@ -141,7 +142,7 @@ Open [http://localhost:5173](http://localhost:5173) and dive into the world of �
 
 ![Top Language](https://img.shields.io/github/languages/top/sayanlofi/sabarkotha?style=for-the-badge&color=3178c6)
 ![Repo Size](https://img.shields.io/github/repo-size/sayanlofi/sabarkotha?style=for-the-badge&color=06b6d4)
-![License](https://img.shields.io/github/license/sayanlofi/sabarkotha?style=for-the-badge&color=F59E0B)
+![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)
 
 </div>
 
